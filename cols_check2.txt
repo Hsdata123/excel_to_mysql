@@ -1,0 +1,4 @@
+Error reading d:\python project\excel_to_mysql\弹动个人护理旗舰店\全域推广-投后数据-2026-04-08 00_00_00-2026-04-14 23_59_59-7628384796699541567.xlsx: [Errno 2] No such file or directory: 'd:\\python project\\excel_to_mysql\\弹动个人护理旗舰店\\全域推广-投后数据-2026-04-08 00_00_00-2026-04-14 23_59_59-7628384796699541567.xlsx'
+
+Error reading d:\python project\excel_to_mysql\弹动官方旗舰店\全域推广-投后数据-2026-04-08 00_00_00-2026-04-14 23_59_59-7628386854550945855.xlsx: [Errno 2] No such file or directory: 'd:\\python project\\excel_to_mysql\\弹动官方旗舰店\\全域推广-投后数据-2026-04-08 00_00_00-2026-04-14 23_59_59-7628386854550945855.xlsx'
+

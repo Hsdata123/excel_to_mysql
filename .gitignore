@@ -1,0 +1,11 @@
+百应直播流量数据/
+*.xlsx
+*/*.xlsx
+*/*/*.xlsx
+~.xlsx
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.idea/
+*.swp
